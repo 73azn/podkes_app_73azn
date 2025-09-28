@@ -1,54 +1,84 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/-shAUD0i)
+
 # Podkes App 🎧
 
-![Podkes App UI](https://paper-attachments.dropboxusercontent.com/s_CE298A44AC4BC1486B73C510A9E8123E7FE534010D93FBA37CE311619E6BA986_1739354051306_Screenshot+1446-08-13+at+12.47.45PM.png)
+A Flutter-based mobile application that replicates the UI of a modern podcast app based on the provided Figma design. The app offers a visually appealing, interactive, and multi-language podcast experience with smooth navigation and efficient UI performance.
+
+![Podkes App UI](assets/readme/preview.png)
+---
+
+## ✨ Features Implemented
+
+This project successfully implements all core requirements and adds several advanced features to enhance the user experience.
+
+-   **🌐 Multi-Language Support'** The app fully supports both **English** and **Arabic**, with an easy-to-use language switcher located in a navigation drawer.
+-   **🎵 Interactive Audio Waveform Player'** An immersive player screen that visualizes the audio track with an interactive waveform, allowing users to see the sound as they listen and seek to different parts of the track.
+-   **👤 Custom Profile Picture'** Users can personalize their profile by picking an image from their phone's gallery or taking a new photo with the camera.
+-   **✨ Shimmer Loading Effect'** A smooth and professional shimmer animation is used as a placeholder while content like podcast lists and images are loading, improving the perceived performance.
+-   **📱 Clean Navigation'** A persistent `BottomNavigationBar` allows for seamless navigation between the **Discover**, **Library**, and **Profile** screens.
+-   ** modular UI with Custom Widgets'** The UI is built with reusability in mind, featuring several custom widgets'
+    -   **Profile Options'** A reusable widget for displaying tappable options in the profile screen (e.g., "Change Theme," "Privacy").
+    -   **Podcast Preview Card'** A custom-designed card to elegantly display individual podcast episodes in lists.
+    -   **Playback History List'** A specialized widget to show a list of recently played episodes for easy access.
+-   **⚠️ Logout Confirmation'** An `AlertDialog` is used to confirm that the user wants to log out, preventing accidental sessions ending.
 
 ---
 
-## 📌 Objective
+## 🛠️ Packages Used
 
-Your task is to **replicate the Podkes app UI** using Flutter.  
-The app should provide a **visually appealing** and **interactive** podcast experience with **smooth navigation** and **efficient UI performance**.
+The following packages were key to building this application'
 
----
-
-## 🎨 Figma UI
-
-Reference design:
-
-- [Podcast Mobile App (Community)](https://www.figma.com/design/RqcuinLb0RMD1yyZWS8ahR/Podcast-Mobile-App-(Community)?node-id=0-1&p=f&t=e3UCoP5bxaWjjdT4-0)  
-- [Backup Link](https://www.figma.com/design/RqcuinLb0RMD1yyZWS8ahR/Podcast-Mobile-App-(Community)?node-id=0-1&p=f&t=e3UCoP5bxaWjjdT4-0)
+| Package                                                                | Description                                                      |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| **`easy_localization`** | For implementing multi-language support (English & Arabic).      |
+| **`image_picker`** | To allow users to select images from the gallery or camera.      |
+| **`audio_waveforms`** | To generate and display the interactive audio waveform player.   |
+| **`shimmer`** | For creating the elegant loading shimmer effect.                 |
+| **`path_provider`** | To find the correct device directory for storing audio assets locally. |
 
 ---
 
-## 🔧 Key Features to Implement
+## 📸 Screenshots & Demo
 
-### 1️⃣ BottomNavigationBar (for app navigation)
-- Tabs: **Discover**, **Library**, **Profile**.
-- Active tab should be **highlighted**.
 
-### 2️⃣ Shimmer Effect (for loading states)
-- Implement shimmer effects while fetching **podcast thumbnails** and **user data**.
-- Improves perceived performance and enhances the loading experience.
-
-### 3️⃣ Image Editing for Cover / Avatar (NEW)
-
-### 4️⃣ Dialogs and Sheets
-- Use **`AlertDialog`** for logout confirmation.
+| Discover Screen (English)                           | Player Screen                                       | Profile Screen (Arabic)                             |
+| --------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------- |
+| ![Discover Screen](assets/readme/main.png) | ![Player Screen](assets/readme/player.png) | ![Profile Screen](assets/readme/profile.png) |
 
 ---
 
-## 📂 Submission Guidelines
-- Upload your project to **GitHub** with a well-documented `README.md`.
-- Include **screenshots** or **screen recordings** of the working app.
-- Follow **clean code** practices.
+---
+| Live Demo   (ar/en)                         |
+| --------------------------------------------------- |
+| ![live demo](assets/readme/demo.gif) |
+---
+
+## 🚀 Getting Started
+
+To get a local copy up and running, follow these simple steps.
+
+### Prerequisites
+
+-   Flutter SDK (version 3.x or higher)
+-   An editor like VS Code or Android Studio.
+
+### Installation
+
+1.  **Clone the repository'**
+    ```sh
+    git clone https://github.com/Camp-management/podkes-app-73azn
+    ```
+2.  **Navigate to the project directory'**
+    ```sh
+    cd podkes-app-73azn
+    ```
+3.  **Install dependencies'**
+    ```sh
+    flutter pub get
+    ```
+4.  **Run the app'**
+    ```sh
+    flutter run
+    ```
 
 ---
 
-## ⏳ Deadline
-Submit by **[28-9]** before **10:00 AM**.
-
----
-
-## ✨ Reminder
-> _"Keep coding, keep creating! Great UI makes great experiences."_ 🚀

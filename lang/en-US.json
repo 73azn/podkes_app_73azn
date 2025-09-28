@@ -1,0 +1,35 @@
+{
+    "title":"Podkes",
+    "des1":"A blog is a regularly updated website or online journal where an individual or group posts written entries, typically displayed in reverse chronological order for readers to view.",
+    "des2":"A podcast is an episodic series of spoken word digital audio files that a user can download to a personal device for easy listening.",
+    "des3":"A streaming service is an on-demand online platform that delivers video and audio content, such as movies and television shows, to a user's device over the internet for immediate playback."
+    ,"discover":"Discover"
+    ,"library":"Library"
+    ,"profile":"Profile",
+     "auth1":"Claire Malone",
+     "auth2":"Abumenyang",
+     "auth3": "Tir McDohl",
+     "auth4":"Denny Kulon",
+     "title1":"The missing 96 percent of the universe",
+     "title2":"How Dolly Parton led me to an epiphany",
+     "title3":"The missing futures",
+     "title4":"Ngobam with Denny Caknan",
+     "wait":"Please wait",
+     "lang":"it's already English",
+     "search":"Search",
+     "all":"All",
+     "tech":"Tech",
+     "life":"Life",
+     "comedy":"Comedy",
+     "trending":"Trending",
+    "played recently":"Played recently",
+    "your playlist":"Your playlist",
+    "empty":"Empty",
+    "change profile":"Change profile",
+    "change theme":"Change theme",
+    "privacy":"Privacy",
+    "about":"About",
+    "logout":"Logout",
+    "now playing":"Now playing"
+    
+}
